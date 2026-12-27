@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.196.72
+  servername: ''
 - name: 🇲🇩 MD 05 - xiaohe
   type: vmess
   server: 158.173.196.70
